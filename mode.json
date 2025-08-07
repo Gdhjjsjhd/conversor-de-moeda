@@ -1,0 +1,14 @@
+        { "codigo": "USD", "nome": "Dólar Americano", "simbolo": "$", "valor": 5.47},
+        { "codigo": "EUR", "nome": "Euro", "simbolo": "€", "valor": 6.43},
+        { "codigo": "JPY", "nome": "Iene Japonês", "simbolo": "¥", "valor": 0.051},
+        { "codigo": "GBP", "nome": "Libra Esterlina", "simbolo": "£", "valor": 7.01},
+        { "codigo": "AUD", "nome": "Dólar Australiano", "simbolo": "$", "valor": 4.23},
+        { "codigo": "CAD", "nome": "Dólar Canadense", "simbolo": "$", "valor": 4.10},
+        { "codigo": "CHF", "nome": "Franco Suíço", "simbolo": "CHF", "valor": 6.00},
+        { "codigo": "CNY", "nome": "Yuan Chinês", "simbolo": "¥", "valor": 0.84},
+        { "codigo": "SEK", "nome": "Coroa Sueca", "simbolo": "kr", "valor": 0.59},
+        { "codigo": "NZD", "nome": "Dólar Neozelandês", "simbolo": "$", "valor": 3.50},
+        { "codigo": "ZAR", "nome": "Rand Sul-Africano", "simbolo": "R", "valor": 0.30},
+        { "codigo": "INR", "nome": "Rúpia Indiana", "simbolo": "₹", "valor": 0.07},
+        { "codigo": "BRL", "nome": "Real Brasileiro", "simbolo": "R$", "valor": 1.00}
+}
